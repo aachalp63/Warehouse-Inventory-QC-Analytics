@@ -31,7 +31,8 @@ An end-to-end warehouse inventory analytics project using MySQL and Excel to mon
 ## Dashboard Preview
 
 ### 1. Warehouse Inventory QC Dashboard
-![QC Dashboard](Screenshots/Warehouse_QC_Dashboard.png)
+<img width="1111" height="487" alt="image" src="https://github.com/user-attachments/assets/69389e43-aa5b-42ca-9384-0d2a3e4d5a9c" />
+
 
 ### 2. Inventory & Warehouse Performance
 ![Inventory Dashboard](Screenshots/Inventory_Performance_Dashboard.png)
