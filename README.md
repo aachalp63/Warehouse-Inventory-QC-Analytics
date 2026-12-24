@@ -35,7 +35,8 @@ An end-to-end warehouse inventory analytics project using MySQL and Excel to mon
 
 
 ### 2. Inventory & Warehouse Performance
-![Inventory Dashboard](Screenshots/Inventory_Performance_Dashboard.png)
+<img width="1302" height="566" alt="image" src="https://github.com/user-attachments/assets/a2366a9c-1aef-456c-90f8-a4d9c5d7a11a" />
+
 
 ## Key Features
 - Inventory quality and severity analysis
